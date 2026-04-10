@@ -1,0 +1,63 @@
+body {
+    font-family: 'Segoe UI';
+    margin: 0;
+    background: linear-gradient(to right, #74ebd5, #9face6);
+}
+
+header {
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.main {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.products, .cart {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 40%;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.card {
+    background: #f9f9f9;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    background: #e0f7fa;
+}
+
+button {
+    background: #27ae60;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #219150;
+}
+
+.checkout {
+    background: #e67e22;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.checkout:hover {
+    background: #ca6f1e;
+}
